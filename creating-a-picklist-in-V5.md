@@ -1,0 +1,1 @@
+add field into /config_base_v5/config/entities/sys_entity.js
