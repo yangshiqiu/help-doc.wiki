@@ -11,4 +11,4 @@ ERROR	plugin	postgresql-store	XUE	Query Failed	{
   "routine": "transformUpdateStmt"
  },
 
-problem could relate to field naming
+problem could relate to field naming, cap letter not allowed for the first letter of name
