@@ -1,0 +1,1 @@
+add 'employment' into config/entities/sys_user.entity.js
