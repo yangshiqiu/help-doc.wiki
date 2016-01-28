@@ -1,0 +1,1 @@
+node_modules/isight/config/options.global.js
