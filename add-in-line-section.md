@@ -1,4 +1,4 @@
-1. hardcoded a html<div> tag to create a container inside case=capture form
+1. hardcoded a html<div> tag to create a container inside case capture form
 2. create a new dust template inside public/templates/custom-forms
 3. create a new collection.js file in public/js/collections/
 4. add this sub view in function onRendered inside public/js/view/case/new-capture-view-ex.js
