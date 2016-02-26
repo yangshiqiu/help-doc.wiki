@@ -1,0 +1,1 @@
+model.js file make a default{} after  module.exports = CaseModel.extend({
