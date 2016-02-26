@@ -1,0 +1,1 @@
+add parseAsDateTimePeriod: true inside case-model-ex
