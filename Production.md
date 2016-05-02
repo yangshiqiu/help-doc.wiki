@@ -1,14 +1,15 @@
 ## server.env:
 
-`NODE_ENV=production`
+`NODE_ENV=production`<br>
 `BASE_URL=https://URL`
 
 
 `QUARTZ_CALLBACK=http://10.1.8.112:7000/api/job`
+
 `QUARTZ_URL=http://10.1.8.112:8080/scheduler/api`
 
 
-`MAIL_FROM=info@EMAIL`
+`MAIL_FROM=info@EMAIL`<br>
 `MAIL_HOST=192.168.100.243`
 `MAIL_DISABLE_STARTTLS=true`
 `MAILSRV_DOMAIN=URL`
