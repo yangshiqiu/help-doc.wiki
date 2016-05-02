@@ -1,3 +1,14 @@
+## env.js
+`_env.PROD_DB_HOST='DBASE';`<br>
+`_env.PROD_SERVICE_HOST='SERVICES INTERNAL IP';`<br>
+`_env.PROD_SERVER_NAME='nychc.i-sight.com';`<br>
+`_env.PROD_CERT_FILE='star_i-sight_com.pem';`<br>
+`_env.PROD_KEY_FILE='i-sight_com.key';`<br>
+`_env.PROD_PROXY_TIMEOUT='900';`<br>
+`_env.PROD_ES_HEAP_SIZE='2g';`
+
+
+
 ## server.env:
 
 `NODE_ENV=production`<br>
